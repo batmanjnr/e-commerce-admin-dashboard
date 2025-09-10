@@ -79,3 +79,10 @@ function clearProduct() {
     localStorage.setItem('myshop', JSON.stringify(myShop))
     show()
 }
+function logout() {
+    localStorage.removeItem('signed')
+    setTimeout(()=>{
+        window.location.href='signin.html'
+    },1000)
+    show().removeItem
+}
